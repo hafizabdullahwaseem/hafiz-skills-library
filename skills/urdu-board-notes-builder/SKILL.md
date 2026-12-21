@@ -33,8 +33,37 @@ Every class and subject has its own paper pattern (9th differs from 10th: questi
 - **Q4 Short questions (10)**: answers to the exercise Q1 of every lesson, from the lesson text (with the relevant verse where needed).
 - **Q5 Khulasa (5)**: ~300-360 words per prose lesson, plus guidance on how to write it.
 - **Q6 Essay (15)**: outline, introduction, main points, conclusion, ayat/hadith/sher references. Book essays ~500-1100 words; tell the student to write 300-400 words using the first sentence of each paragraph. Essays absent from the book (e.g. جہیز) are written from own knowledge and flagged.
-- **Q7 Tafheem e ibarat (10)**: each passage with a title and 5 answered questions; if the book gives no answers (practice passages), write them from the passage only.
+- **Q7 Tafheem e ibarat (10)**: passage with 5 questions of 2 marks each. Follow the user's own rules in the section "Tafheem e ibarat (Q7) rules" below for every answer, title, summary and central idea.
 - Q1 MCQs are skipped unless asked.
+
+## Tafheem e ibarat (Q7) rules (the user's own rules; apply to every Q7 answer)
+Source: board guidance the user supplied. Tafheem = fahm, understanding the writer's core message. One passage, 5 questions, 2 marks each.
+
+**Solving steps**
+1. Read the passage 1-2 times first; grasp the central topic (nafs-e-mazmoon) and overall impression (majmoo'i ta'assur) before looking at the questions.
+2. **Own words, never copy.** Verbatim sentences from the passage can lose up to half the marks. Rephrase the facts; keep the language balanced (not needlessly hard, not so simple that the meaning bends).
+3. **Stay inside the text.** No outside knowledge, assumptions or personal opinion. Do not distort facts.
+4. **Length:** 2-3 lines per 2-mark answer (3-4 lines with elaboration), never a one-word or one-line answer. Give the direct answer in own words, then one connecting sentence of reason or consequence taken from the passage.
+5. **Locating answers:** they usually follow the passage order (Q1 near the top, Q2 in the middle...). If not stated in one line, deduce from the overall impression.
+
+**Rephrasing techniques**
+- Extract the idea, do not hunt for matching words: read the answer area, ask "what fact is stated here?", then say it as if explaining to a friend.
+- Swap key words for synonyms (e.g. جدوجہد → کوشش; رقابت → حسد/جلن) and reorder the clauses.
+- Never start an answer with a vague pronoun (اس، ان، وہ); name the subject (e.g. مولانا الطاف حسین حالی).
+- Metaphor/idiom questions (e.g. برف کے کیڑے): say who or what is meant and why, do not repeat the phrase.
+
+**Presentation (for 10/10)** — apply it in the notes' sample answers and in the "how to write" intro page:
+1. Main heading at the top: `سوال نمبر 7: تفہیمِ عبارت`.
+2. A short subheading before every answer (e.g. `عنوان`, `مقابلے کا مقصد`, `برف کے کیڑے سے مراد`).
+3. Answer in numerical order 1 to 5.
+
+**Title (عنوان)**: give 2 to 3 titles, each very short (1-3 words), never a full sentence, specific not vague (not "سبق آموز کہانی"). If the theme is unclear, read the first and last sentences and look for repeating key words (kileedi alfaaz). Example (Hali passage): مولانا حالی کی انصاف پسندی / مولانا حالی کی عالی ظرفی / حالی اور ان کے ہم عصر.
+
+**Summary (خلاصہ), if asked**: about one third of the passage's word count (120 words → ~40). Method: take 1-2 key words or ideas from each line; condense wordy phrases; drop quotations, proverbs and examples (or rephrase without quotation marks); join into one short paragraph; own words only.
+
+**Central idea (مرکزی خیال), if asked**: 1.5 to 2 lines, 1-2 concise sentences on the author's core message or objective; no secondary details.
+
+**Applying it when building Q7 notes**: for each passage give 2-3 short titles, then the five questions with a subheading and a 2-3 line own-words answer, plus a summary (about one third) and a central idea (1.5-2 lines) for the passage. If the book gives no answers (practice passages), write them from the passage only. When the user later supplies more Q7 rules, add them here.
 
 ## Process (one step per lesson)
 1. Task list; state the plan in one sentence; start at once (ask only if the format or scope is truly ambiguous).
