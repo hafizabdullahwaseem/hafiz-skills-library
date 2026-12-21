@@ -54,7 +54,7 @@ Source: board guidance the user supplied. Tafheem = fahm, understanding the writ
 
 **Presentation (for 10/10)** — apply it in the notes' sample answers and in the "how to write" intro page:
 1. Main heading at the top: `سوال نمبر 7: تفہیمِ عبارت`.
-2. A short subheading before every answer (e.g. `عنوان`, `مقابلے کا مقصد`, `برف کے کیڑے سے مراد`).
+2. A short subheading before every answer (e.g. `عنوان`, `مقابلے کا مقصد`, `برف کے کیڑے سے مراد`). **Always centre the subheading** on its own line (in the PDFs: a centred coloured label above each answer); the user says it looks more professional in presentation. Apply this to any answer heading in every question type, not only Q7.
 3. Answer in numerical order 1 to 5.
 
 **Title (عنوان)**: give 2 to 3 titles, each very short (1-3 words), never a full sentence, specific not vague (not "سبق آموز کہانی"). If the theme is unclear, read the first and last sentences and look for repeating key words (kileedi alfaaz). Example (Hali passage): مولانا حالی کی انصاف پسندی / مولانا حالی کی عالی ظرفی / حالی اور ان کے ہم عصر.
