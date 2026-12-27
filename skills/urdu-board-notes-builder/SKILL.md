@@ -1,14 +1,16 @@
 ---
 name: "urdu-board-notes-builder"
-description: "Build Urdu-language board-exam notes PDFs (per question type, plus one combined PDF) from textbook PDFs, pairing scheme, model paper and board item bank, with star marks."
+description: "Build Urdu-language board-exam notes PDFs for Class 9, 10, 11 or 12 (per question type, plus one combined PDF) from textbook PDFs and the paper pattern; pairing scheme, model paper and item bank are optional (stars)."
 ---
 
 # Urdu board-exam notes builder
 
-Use when the user (Hafiz Abdullah Waseem, Pakistan) sends textbook chapters and wants exam notes as professional Urdu PDFs. First built for Urdu Class 10 (Punjab Board, PECTAA Smart Syllabus 2027); reuse for any subject or class.
+Use when the user (Hafiz Abdullah Waseem, Pakistan) sends textbook chapters and wants exam notes as professional Urdu PDFs. First built for Urdu Class 10 (Punjab Board, PECTAA Smart Syllabus 2027); the same method serves Class 9, 10, 11 and 12 (and any subject), each class built strictly to its own paper pattern.
 
 ## Step 0: the paper pattern comes first
 Every class and subject has its own paper pattern (9th differs from 10th: question types, marks, choices). **Do not assume the Class 10 Urdu pattern below.** The user will give the paper pattern first (text or PDF); ask for it if it has not come yet. Build the notes to that pattern: one notes PDF per paper question, with the marks, choice rules and answer length the pattern states. Then take the books/chapters one by one, asking for PDFs as needed.
+
+**Class-wise adaptation (9th / 10th / 11th / 12th):** the pipeline (data module per lesson -> section builders -> PDFs) stays the same; only these change with the class, and each comes from the pattern the user gives: the list and marks of questions; how many shers/passages the paper asks and the choice; per-answer length (Class 9/10: 2 marks per sher, about one page or less; Class 11/12 boards: longer, 1.5-2 pages per sher and a heavier poetry/prose weight); whether underlined words and meanings are asked (Class 9/10 yes, Inter no); the heading rules. Never copy the Class 10 numbers to another class: restate the class's pattern in one line at the start of the work, take the user's confirmation only if the pattern is unclear, and write the answer lengths from it.
 
 ## Standing rules (from the user)
 - Reply in Urdu, short and direct. Do the work, do not suggest it. After finishing: one-two sentence outcome, list of things to verify, one next step.
@@ -28,13 +30,47 @@ Every class and subject has its own paper pattern (9th differs from 10th: questi
 - Extra books (e.g. grammar book for essays and comprehension passages).
 
 ## Question types and how to answer (reference: the Urdu Class 10 pattern used before; follow the user's current pattern instead if it differs)
-- **Q2 Ashaar tashreeh (10)**: every sher of each nazm/ghazal: difficult words with meanings, tashreeh ~60-75 words, markazi khayal; theme of whole poem at start. Paper asks 3 of 4 nazm shers + 2 of 3 ghazal shers, 2 marks each.
-- **Q3 Nasr tashreeh (10)**: split each prose lesson into passages the paper could pick (marks: author 1 + lesson 1 + 3 underlined words with meanings + tashreeh 5). Per passage: 3 likely underlined words with meanings, other hard words, siyaq o sabaq, tashreeh (~100-140 words, longer for early lessons ~200-240).
+- **Q2 Ashaar tashreeh (10)**: every sher of each nazm/ghazal: difficult words with meanings, tashreeh ~60-75 words, markazi khayal; theme of whole poem at start. Paper asks 3 of 4 nazm shers + 2 of 3 ghazal shers, 2 marks each. Write every tashreeh by the "Tashreeh rules (Q2 poetry and Q3 prose)" section below.
+- **Q3 Nasr tashreeh (10)**: split each prose lesson into passages the paper could pick (marks: author 1 + lesson 1 + 3 underlined words with meanings + tashreeh 5). Per passage: 3 likely underlined words with meanings, other hard words, siyaq o sabaq, tashreeh (~100-140 words, longer for early lessons ~200-240). Follow the heading order, siyaq o sabaq and expansion rules in the "Tashreeh rules (Q2 poetry and Q3 prose)" section below.
 - **Q4 Short questions (10)**: answers to the exercise Q1 of every lesson, from the lesson text (with the relevant verse where needed).
 - **Q5 Khulasa (5)**: ~300-360 words per prose lesson, plus guidance on how to write it.
 - **Q6 Essay (15)**: outline, introduction, main points, conclusion, ayat/hadith/sher references. Book essays ~500-1100 words; tell the student to write 300-400 words using the first sentence of each paragraph. Essays absent from the book (e.g. جہیز) are written from own knowledge and flagged.
 - **Q7 Tafheem e ibarat (10)**: passage with 5 questions of 2 marks each. Follow the user's own rules in the section "Tafheem e ibarat (Q7) rules" below for every answer, title, summary and central idea.
 - Q1 MCQs are skipped unless asked.
+
+## Tashreeh rules (Q2 poetry and Q3 prose) — the user's own rules
+Source: board guidance the user supplied (written for FBISE / Matric). The user said: apply them according to the **Class 10 paper pattern**. Numbers in the guidance are Class 12 / FBISE figures (1.5-2 pages per sher, 21 marks, 20-25 minutes). For Class 12 / Class 11 use them as given (with the class's own pattern); for Class 10 and 9 scale down (2 marks per sher): used so far ~110-130 words per sher (two paragraphs of ~55-65 words), and the user was asked whether he wants a full page (~180-220 words); follow his answer.
+
+**Ghazal vs nazm**
+- Ghazal: each sher is an independent unit with its own theme (ishq-e-haqiqi, ishq-e-majazi, social comment), so explain every sher separately; never combine ghazal shers. A ghazal has no title: never write "غزل کا عنوان".
+- Nazm: one central idea (markazi khayal) and a title (unwan). Shers may be explained singly or together (ikathi tashreeh, roughly twice the single length).
+
+**Heading sequence (each heading centred, tashreeh followed by `:-`)**
+- Nazm: نظم کا عنوان (1 mark) → شاعر کا نام (1 mark) → مفہوم (optional, 2 concise lines, must be 100% accurate or omit) → تشریح:-
+- Ghazal: شاعر کا نام (1 mark) → صنفِ ادب: غزل → تشریح:- (no separate مفہوم heading; a 1-2 line core meaning may open the first paragraph).
+- Prose iqtebas (Q3): سبق کا عنوان (write unwan, never "سبق کا نام") (1) → مصنف کا نام (1) → خط کشیدہ الفاظ کے معانی (kept in Class 9/10; omitted in Inter) → سیاق و سباق → تشریح:-
+
+**Body of the tashreeh**
+- Open with 5-7 lines (ghazal 3-7) on the poet's style (usloob-e-bayan) and artistic traits; no birth date, hometown or ancestry. Keep one prepared, reusable poet-intro paragraph per poet in the notes (the user wants these for weaker students to adapt).
+- Line-by-line paragraphs: first misra in paragraph 1, second misra in paragraph 2 (a third short paragraph for the conclusion is fine).
+- Formal academic wording: "اس شعر میں شاعر بیان کرتا ہے…", not "اس شعر کی تشریح میں شاعر کہتا ہے".
+- Prose: expand the passage to about 3 times its length. Siyaq o sabaq = 4-6 lines on the flow of the text, ending with a locus statement: "تشریح طلب اقتباس سبق کے ابتدائی / درمیانی / آخری حصے سے لیا گیا ہے۔" (choose by the passage's position in the lesson).
+- Within the two paragraphs make the meaning explicit in the first lines, name one or two devices, and end with the lesson of the sher.
+- Quality over quantity: no filler or repetition; evaluators penalise it. Use correct spelling and real literary devices (tashbeeh, isti'ara, talmih, tazad, takrar, mubaligha, husn-e-ta'leel, muraat-un-nazeer).
+
+**References (hawala-jat)**
+- 1-2 per sher/section: reference verses, Quran-verse translations or hadith translations. Centre them with a blank line above and below. Introduce poetry with the centred tag "بقول شاعر"; put prose maxims and scripture translations in inverted commas.
+- **Zero tolerance:** a wrong verse, misquoted ayat/hadith or misattributed poet loses marks heavily. If not certain of a quote, omit it.
+
+**New tashreeh layout in the PDFs (user approved the hamd sample, then asked for it everywhere)**
+- Poem intro box once per poem (title, poet, theme, poet-style paragraph); then per sher/band: the heading row (centred coloured labels: نظم کا عنوان + شاعر کا نام; ghazal: شاعر کا نام + صنفِ ادب: غزل), مفہوم (nazm only), تشریح:-, then **the sher itself centred in a box**, paragraph 1 (first misra), the **reference box**, paragraph 2 (second misra), then مرکزی خیال.
+- **Reference box (hawala):** centred, highlighted, with a heading label: «حوالہ — قرآنِ مجید» or «حوالہ — حدیثِ مبارکہ» (translation in inverted commas with surah/ayat or book name), poetry: «حوالہ» + «بقول شاعر» + the lines centred. One or two per sher; none when not sure. Data module per poem (`q2new/<poem>.py`): `D = dict(title, poet, intro, sher=[dict(mafhoom, p1, p2, refs=[(tag, text)])])` with tag آیت / حدیث / شاعر; ghazal modules have no mafhoom and no title. Do not reuse the same ayat for neighbouring shers, check each ayat's number and meaning, and re-verify the quotes with the user (he checks them against the book).
+- 5-line bands (e.g. a mukhammas): p1 = opening lines, p2 = remaining lines.
+
+**Time and presentation advice (put in the intro page)**
+- Practise the whole nazm question in about 25 minutes (Class 12 figure; for Class 10 scale it); split time equally among the shers; do short high-yield questions first and keep long poetry/prose tashreeh for the second half.
+- Cut Marker 605 (broad nib) for question numbers and main headings, nib facing right for Urdu; Cut Marker 604 (narrow nib) for sub-headings, "شاعر کا نام" and the centred "بقول شاعر"; dark non-fading pen for the body; keep the two misras of a sher the same visual width.
+- Preparation: understand difficult words and the central theme and write in own words (no rote learning); keep a notebook of reliable reference verses by theme (hamd, naat, ishq, sabr, waqt).
 
 ## Tafheem e ibarat (Q7) rules (the user's own rules; apply to every Q7 answer)
 Source: board guidance the user supplied. Tafheem = fahm, understanding the writer's core message. One passage, 5 questions, 2 marks each.
@@ -79,7 +115,7 @@ Source: board guidance the user supplied. Tafheem = fahm, understanding the writ
 - Header/footer: use CSS @page margin boxes (top colour stripe, bottom page number with `counter(page, persian)`), one named page per section (`page:s2` ...) so that cover/divider pages (`@page cover{margin:0}`) stay clean. Do not use Playwright header/footer templates (they show on full-bleed pages).
 - Contents page numbers: render twice. Pass 1 with `@@PG:anchor@@` placeholders, read Chromium named destinations with pypdf (`named_destinations`, `get_destination_page_number`), then fill and render again. Contents table gets its own page (`break-before:page`).
 - Deliverables: one **Complete** PDF (master cover, master contents, ★★ overview, each question with divider, contact page) and one separate full PDF per question. Names: `<Subject> <Class> - 00 Complete Notes (All Questions).pdf`, `... - Q2 <Topic>.pdf` etc.
-- Code layout that worked: data modules per lesson; `common.py` (CSS, cover/divider/contact builders, badges); `sections.py` (star mapping and section builders); `make_all.py` (render per section and combined).
+- Code layout that worked (Class 10 Urdu, reusable for any class): data modules per lesson (`q2new/` for the new-format poetry tashreeh); `common.py` (CSS, cover/divider/contact builders, badges); `sections.py` (star mapping and section builders); `make_all.py` (render per section and combined).
 
 ## Verification (last task)
 Render sample pages (cover, contents, a body page of each PDF) to PNG at ~50 dpi, build a contact sheet and look at it; check pdfinfo page counts, contents page numbers, that no page is nearly empty, and that the script prints no WARN lines. Then send files.
