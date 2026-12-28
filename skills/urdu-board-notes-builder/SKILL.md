@@ -32,7 +32,7 @@ Every class and subject has its own paper pattern (9th differs from 10th: questi
 ## Question types and how to answer (reference: the Urdu Class 10 pattern used before; follow the user's current pattern instead if it differs)
 - **Q2 Ashaar tashreeh (10)**: every sher of each nazm/ghazal: difficult words with meanings, tashreeh ~60-75 words, markazi khayal; theme of whole poem at start. Paper asks 3 of 4 nazm shers + 2 of 3 ghazal shers, 2 marks each. Write every tashreeh by the "Tashreeh rules (Q2 poetry and Q3 prose)" section below.
 - **Q3 Nasr tashreeh (10)**: split each prose lesson into passages the paper could pick (marks: author 1 + lesson 1 + 3 underlined words with meanings + tashreeh 5). Per passage: 3 likely underlined words with meanings, other hard words, siyaq o sabaq, tashreeh (~100-140 words, longer for early lessons ~200-240). Follow the heading order, siyaq o sabaq and expansion rules in the "Tashreeh rules (Q2 poetry and Q3 prose)" section below.
-- **Q4 Short questions (10)**: answers to the exercise Q1 of every lesson, from the lesson text (with the relevant verse where needed).
+- **Q4 Short questions (10)**: answers to the exercise Q1 of every lesson, from the lesson text (with the relevant verse where needed). Follow the "Short questions (Q4) rules" section below.
 - **Q5 Khulasa (5)**: ~300-360 words per prose lesson, plus guidance on how to write it.
 - **Q6 Essay (15)**: outline, introduction, main points, conclusion, ayat/hadith/sher references. Book essays ~500-1100 words; tell the student to write 300-400 words using the first sentence of each paragraph. Essays absent from the book (e.g. جہیز) are written from own knowledge and flagged.
 - **Q7 Tafheem e ibarat (10)**: passage with 5 questions of 2 marks each. Follow the user's own rules in the section "Tafheem e ibarat (Q7) rules" below for every answer, title, summary and central idea.
@@ -112,6 +112,19 @@ Source: board guidance the user supplied. Tafheem = fahm, understanding the writ
 
 ## Prose tashreeh upgrade (Q3) — overlay method, one lesson at a time
 Keep the original passage data untouched and add an overlay module (`q3x.py`) keyed by (lesson key, passage index): `REFS` (list of (tag, text); tag آیت / حدیث / شاعر), `EXTRA` (one analysis paragraph, inserted before the last paragraph, for passages whose tashreeh is shorter than ~1.7x the passage; it names the style/device, a quotation or the author's technique, never filler) and `CUT` (replace an inline quotation with a pointer to the reference box). The builder shows the reference box after the second paragraph. Layout per passage: passage box, centred row [سبق کا عنوان | مصنف کا نام], خط کشیدہ الفاظ کے معانی, مزید مشکل الفاظ, سیاق و سباق (ending with the locus sentence), تشریح:-. Reference choice: match the theme of that passage (envy, trust, honesty, hope...), prefer Quran ayat and well-known sahih hadith, give surah/ayat number or hadith book, never invent; if no sure reference exists leave the box out and tell the user. Length target for Class 10: about 250-350 words (a full 3x is only reachable for short passages). Report the coverage (references per passage) and the ayat/hadith the user must verify.
+
+## Short questions (Q4) rules — researched, per class
+**Pattern found online (Dec 2026):** Class 9 and Class 10 Punjab boards: 8 short questions are set, the student attempts any 5, 2 marks each (10 marks). The sources state no official line limit. The FBISE (federal) guidance says to write at least 4 lines because guide-book one-liners lose marks, give each answer a heading, and draw a short ruled line after each answer. **Class 11 and Class 12: the scheme is only published as an image or PDF, nothing readable was found, so do not copy the 9/10 numbers: ask the user for the pattern (count, attempt, marks) before building.**
+
+**Answer rules (default for a 2-mark answer; scale lines with marks, about 1.5 lines per mark for Inter if the user's pattern gives more marks)**
+- Write the question first with its number, then a short centred subheading, then the answer.
+- 3-4 lines, about 30-60 words. Never one word or one line, unless the question asks for a single fact; then add one supporting clause (reason, place, consequence) so it is not a bare fact.
+- Start with the words of the question so the answer is a full sentence; direct answer first, one reason or example second. Name the subject, do not start with a vague pronoun.
+- Own words from the lesson; do not copy whole paragraphs. Stay inside the lesson text, no outside facts.
+- List questions (names, parts, kinds): numbered list, one short phrase each, plus a closing sentence if useful. Meaning/idiom/talmih questions: meaning, then story or use. Difference questions: define both, then contrast. Poetry questions: quote the sher centred when it is the answer, then explain.
+- Bold the key words and names (blue marker on paper). Use a reference (ayat, hadith, sher) only where it truly supports the answer; if unsure, leave it out.
+- Check by script: print every answer outside 25-60 words (lists excepted) and fix with an overlay module `q4x.py` (`FIX[(lesson number as str, index)] = new HTML`), never by editing the lesson data.
+- The Q4 intro page shows these rules as a table and the pattern line; study notes still cover all questions of every lesson (the paper picks 5 of 8).
 
 ## PDF design (the user wants colourful, never plain)
 - Build HTML (dir=rtl, lang=ur) and render with Python Playwright Chromium `page.pdf(prefer_css_page_size=True, print_background=True, outline=True, tagged=True)`. Font FreeSerif (Urdu digits ۰-۹).
